@@ -13,11 +13,15 @@
 ## Login
 **URL:** http://cse112oldproj.herokuapp.com/login
 
+**Purpose:** Login Enque as owner.
+
 ## Signup
 **URL:** http://cse112oldproj.herokuapp.com//register
 
-**Purpose:** Allow a company to sign up for RoboBetty.
+**Purpose:** Sign up for Enque.
 
 ## Dashboard
 
 **URL:** http://cse112oldproj.herokuapp.com/dashboard
+**Purpose:** Look up overall summary and status
+
