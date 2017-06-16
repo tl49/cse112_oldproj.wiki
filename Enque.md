@@ -1,5 +1,5 @@
 ## Landing Page
-URL: http://cse112oldproj.herokuapp.com
+**URL:** http://cse112oldproj.herokuapp.com
 
 **Purpose:** All the links to navigate / sign up / login
 
@@ -20,4 +20,4 @@ URL: http://cse112oldproj.herokuapp.com
 
 ## Dashboard
 
-
+**URL:** http://cse112oldproj.herokuapp.com/dashboard
